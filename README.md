@@ -1,2 +1,2 @@
 # PlantCare
-A full-stack web application for managing plant care, watering schedules, and plant growth.
+A software project for planning and developing a plant care management application using Agile practices.
